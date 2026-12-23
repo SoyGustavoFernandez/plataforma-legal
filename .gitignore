@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+bin/
+obj/
+node_modules/
+dist/
+.angular/
+.vs/
+*.user
+*.pfx
+.claude/settings.local.json
